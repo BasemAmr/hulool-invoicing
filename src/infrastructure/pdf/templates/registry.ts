@@ -846,6 +846,17 @@ generic_delivery_21: {
     isBilingual: true,
     descriptionAr: "قالب فاتورة ضريبية ثنائي اللغة بجداول منظمة للبائع والعميل وجدول أصناف مفصل ورمز ريال سعودي",
   },
+  raha_textiles: {
+    id: "raha_textiles",
+    nameAr: "قالب منسوجات الراحة",
+    nameEn: "Al-Raha Textiles Template",
+    parentCategory: "standard",
+    category: "bilingual",
+    primaryColor: "#000000",
+    accentColor: "#F8CBAD",
+    isBilingual: true,
+    descriptionAr: "قالب فاتورة ضريبية ثنائي اللغة بترويسة ثلاثية وشبكة بيانات مع رمز QR وجدول أصناف بترويسة خوخية",
+  },
 };
 
 export const TEMPLATES_LIST: TemplateDefinition[] = Object.values(TEMPLATES_REGISTRY);

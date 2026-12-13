@@ -8,6 +8,7 @@ import { FastWoodTemplate } from "./fast-wood-template";
 import { TamouhCompanyTemplate } from "./tamouh-company-template";
 import { NourFakhamaTemplate } from "./nour-fakhama-template";
 import { BinHarkilTemplate } from "./bin-harkil-template";
+import { RahaTextilesTemplate } from "./raha-textiles-template";
 import type { InvoicePdfInput } from "@/application/ports/pdf-renderer";
 import type { InvoiceDto } from "@/application/dto";
 import type { CompanyRecord } from "@/application/ports/company-repository";
@@ -123,6 +124,7 @@ describe("Templates PDF Rendering", () => {
     { templateId: "tamouh_company", Template: TamouhCompanyTemplate },
     { templateId: "nour_fakhama", Template: NourFakhamaTemplate },
     { templateId: "bin_harkil", Template: BinHarkilTemplate },
+    { templateId: "raha_textiles", Template: RahaTextilesTemplate },
   ];
 
   for (const { templateId, Template } of newTemplates) {
